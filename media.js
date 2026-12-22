@@ -1,4 +1,4 @@
-import {catalog} from './media-catalog.js?v=watch01';
+import {catalog} from './media-catalog.js?v=watch02';
 import {playable,embedURL} from './media-player.js?v=final04';
 const dialog=document.getElementById('cinema'),player=document.getElementById('cinemaPlayer');
 let opener;
